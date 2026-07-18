@@ -190,6 +190,10 @@ body {
     font-family: "Sriracha", cursive;
     
 }
+
+.name{
+    margin-left: 50px
+}
 .date__of__birth{
     border: 3px solid var(--color-black);
     position: relative;
@@ -772,12 +776,7 @@ body {
         border: 6px solid var(--color-black);
     }
 
-    .name {
-        position: absolute;
-        padding: 0px 3px;
-        bottom: -6px;
-        border: 3px solid var(--color-black);
-    }
+   
 
     .name span {
         font-size: 1rem;
@@ -935,6 +934,9 @@ body {
     animation-delay: 2s;
     transition: 1s;
 }
+
+
+
 @keyframes texth3{
     0%{
         opacity: 1;
@@ -1022,4 +1024,28 @@ body {
     cursor: pointer;
     color: white;
     z-index: 10000000000000000;
+}
+
+@media screen and (max-width: 658px)   {
+.name{
+    margin-left: 0;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    background-color: var(--color-text-pink);
+    border-radius: 50px;
+    margin-top: 20px;
+    font-family: "Sriracha", cursive;
+    position:relative;
+}
+ .name {
+        position: absolute;
+        padding: 0px 3px;
+        bottom: -6px;
+        border: 3px solid var(--color-black);
+    }
+
+.name span{
+    margin: 0 30px
+}
 }
